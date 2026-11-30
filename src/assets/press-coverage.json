@@ -55,6 +55,12 @@
           "outlet": "Eenadu",
           "headline": "Telugu daily, Hyderabad edition (e-paper)",
           "url": "https://epaper.eenadu.net/Home/Index?date=28/11/2026&eid=2&pid=3672796"
+        },
+        {
+          "date": "2026-11-30",
+          "outlet": "Telugu Prabha",
+          "headline": "Telugu daily, Hyderabad district edition (e-paper)",
+          "url": "https://epaper.teluguprabha.net/Hyderabaddistrict?eid=8&edate=30/11/2026&pgid=325256&device=desktop&view=3"
         }
       ]
     },
