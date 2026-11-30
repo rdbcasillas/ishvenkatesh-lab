@@ -33,7 +33,7 @@
           <router-link class="story-link" :to="`/press/${story.slug}`">
             <img
               class="story-image"
-              :src="require(`../assets/images/News/${story.image}`)"
+              :src="require(`../assets/images/News/${story.cardImage || story.image}`)"
               :alt="story.title"
             />
             <span class="story-body">
@@ -113,7 +113,7 @@ export default {
 .story-card:hover { box-shadow: var(--shadow-md); }
 .story-link { color: inherit; display: flex; flex: 1; flex-direction: column; text-decoration: none !important; }
 .story-link:focus-visible { outline: 2px solid var(--color-accent); outline-offset: -2px; }
-.story-image { aspect-ratio: 5 / 2; display: block; object-fit: cover; object-position: center; width: 100%; }
+.story-image { aspect-ratio: 2 / 1; display: block; object-fit: cover; object-position: center; width: 100%; }
 .story-body { display: flex; flex-direction: column; gap: 8px; padding: 20px; transition: background 0.15s ease; }
 .story-link:hover .story-body { background: var(--color-surface-muted); }
 .story-journal { color: var(--color-accent-dark); font-size: 0.82rem; font-style: italic; }

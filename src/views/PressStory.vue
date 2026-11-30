@@ -81,7 +81,7 @@ export default {
 .story-sub { color: var(--color-ink-soft); margin: 8px 0 0; }
 
 .banner { margin: 0 0 40px; }
-.banner-img { aspect-ratio: 5 / 2; border-radius: var(--radius-md); box-shadow: var(--shadow-md); display: block; object-fit: cover; object-position: center; width: 100%; }
+.banner-img { height: auto; border-radius: var(--radius-md); box-shadow: var(--shadow-md); display: block; width: 100%; }
 
 .card-grid { display: grid; gap: 20px; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); }
 .news-card { background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-md); box-shadow: var(--shadow-sm); color: inherit; display: flex; flex-direction: column; gap: 14px; padding: 22px; text-decoration: none !important; transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease; }
