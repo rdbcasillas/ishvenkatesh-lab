@@ -43,6 +43,18 @@
           "outlet": "Telangana Today",
           "headline": "Hyderabad edition (e-paper)",
           "url": "https://epaper.telanganatoday.com/article/Hyderabad?OrgId=281185d36aff&eid=1&imageview=1&device=desktop"
+        },
+        {
+          "date": "2026-11-28",
+          "outlet": "Sakshi",
+          "headline": "Telugu daily, Hyderabad edition (e-paper)",
+          "url": "https://epaper.sakshi.com/Hyderabad_Main?eid=123&edate=28/11/2026&pgid=987002&device=desktop&view=3"
+        },
+        {
+          "date": "2026-11-28",
+          "outlet": "Eenadu",
+          "headline": "Telugu daily, Hyderabad edition (e-paper)",
+          "url": "https://epaper.eenadu.net/Home/Index?date=28/11/2026&eid=2&pid=3672796"
         }
       ]
     },
