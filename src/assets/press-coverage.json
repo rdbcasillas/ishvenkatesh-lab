@@ -73,6 +73,12 @@
       "image": "News-cropped.png",
       "coverage": [
         {
+          "date": "2026-12",
+          "outlet": "Nature",
+          "headline": "These genes help renew spinal nerves in mice",
+          "url": "https://www.nature.com/articles/d44151-026-00234-2"
+        },
+        {
           "date": "2026-11-21",
           "outlet": "The Hindu",
           "headline": "CCMB team identifies genes that spur nerve repair",
