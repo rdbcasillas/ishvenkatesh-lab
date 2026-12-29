@@ -53,6 +53,7 @@
                   :src="require(`../assets/images/awards/${award.image}`)"
                   :alt="`${award.name} - ${award.recipients}`"
                   class="award-image"
+                  :style="award.imagePosition ? { objectPosition: award.imagePosition } : null"
                 />
               </button>
               <div class="award-content">
@@ -96,6 +97,24 @@ export default {
   data() {
     return {
       awards: [
+        {
+          name: "SfN Travel Award",
+          event: "Society for Neuroscience, Neuroscience 2026",
+          year: "2026",
+          recipients: "Anisha S Menon",
+          description: "Received a Society for Neuroscience travel award to attend and present her research at Neuroscience 2026.",
+          image: "Anisha_SFN.jpeg",
+          imagePosition: "0% 20%",
+        },
+        {
+          name: "SfN Trainee Professional Development Award (TPDA)",
+          event: "Society for Neuroscience, Neuroscience 2026",
+          year: "2026",
+          recipients: "Yogesh Sahu",
+          description: "Recognised by SfN for his scientific promise and selected to receive professional development support at Neuroscience 2026.",
+          image: "Yogesh_SFN.jpeg",
+          imagePosition: "100% 20%",
+        },
         {
           name: "IAN Best Poster Award",
           event: "Indian Academy of Neuroscience (IAN), 2026",
