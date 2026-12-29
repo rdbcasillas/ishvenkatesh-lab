@@ -98,11 +98,11 @@ export default {
     return {
       awards: [
         {
-          name: "SfN Travel Award",
-          event: "Society for Neuroscience, Neuroscience 2026",
+          name: "IBRO Travel Award",
+          event: "International Brain Research Organization (IBRO), Neuroscience 2026",
           year: "2026",
           recipients: "Anisha S Menon",
-          description: "Received a Society for Neuroscience travel award to attend and present her research at Neuroscience 2026.",
+          description: "Received an IBRO travel award to attend and present her research at the Society for Neuroscience meeting, Neuroscience 2026.",
           image: "Anisha_SFN.jpeg",
           imagePosition: "0% 20%",
         },
